@@ -1,0 +1,12 @@
+<RCC>
+    <qresource prefix="/">
+        <file>images/asteroid4px.png</file>
+        <file>images/asteroidpc.png</file>
+        <file>images/city_skyline.png</file>
+        <file>images/city_skyline_destroyed.png</file>
+	<file>images/lazer.png</file>
+        <file>images/explosion.gif</file>
+        <file>images/International_Morse_Code.svg.png</file>
+        <file>images/Telegraph_key_and_sounder,_L.C.T._(L._C._Tillotson)_and_Co.,_8_Dey_Street,_NY_-_Bennington_Museum_-_Bennington,_VT_-_DSC08636.JPG</file>
+    </qresource>
+</RCC>
