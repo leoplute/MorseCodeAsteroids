@@ -1,78 +1,35 @@
-# This file is used to ignore files which are generated
-# ----------------------------------------------------------------------------
-
-*~
-*.autosave
-*.a
+# Build output (qmake build/ dir, compiled objects, app bundle)
 build/
-*.core
-*.moc
 *.o
 *.obj
-*.orig
-*.rej
+*.a
 *.so
 *.so.*
-*_pch.h.cpp
-*_resource.rc
-*.qm
-.#*
-*.*#
-core
-!core/
-tags
-.DS_Store
-.directory
-*.debug
-Makefile*
-*.prl
 *.app
+*.prl
+
+# Qt-generated sources (only ever appear inside build/, listed for safety)
 moc_*.cpp
 ui_*.h
 qrc_*.cpp
-Thumbs.db
-*.res
-*.rc
+*.moc
+*.qm
+
+# qmake / Qt Creator machine-specific files
 /.qmake.cache
 /.qmake.stash
-
-# qtcreator generated files
 *.pro.user*
-CMakeLists.txt.user*
 
-# xemacs temporary files
-*.flc
+# Editor-specific config (machine-dependent paths)
+.vscode/
 
-# Vim temporary files
+# OS cruft
+.DS_Store
+Thumbs.db
+
+# Editor backup/swap files
+*~
+*.autosave
+*.orig
+*.rej
 .*.swp
-
-# Visual Studio generated files
-*.ib_pdb_index
-*.idb
-*.ilk
-*.pdb
-*.sln
-*.suo
-*.vcproj
-*vcproj.*.*.user
-*.ncb
-*.sdf
-*.opensdf
-*.vcxproj
-*vcxproj.*
-
-# MinGW generated files
-*.Debug
-*.Release
-
-# Python byte code
-*.pyc
-
-# Binaries
-# --------
-*.dll
-*.exe
-
-# Box2D
-# --------
-Box2D/
